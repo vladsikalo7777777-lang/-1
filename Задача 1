@@ -23,7 +23,7 @@ def process_matrix(matrix):
     return matrix
 
 
-# -------- Основна програма --------
+
 matrix = []
 print("Введіть матрицю 5x6:")
 
